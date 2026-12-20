@@ -17,6 +17,14 @@ https://cdn.jsdelivr.net/gh/Softano/softano-datenblaetter@<commit>/Softano_<Mode
 Sie liegen bewusst **nicht** im Repo `Softano/softano-shop`. Dort stehen 1,5 MB Code; die
 Blätter wiegen 112 MB, und bei jedem Neubau kämen sie dauerhaft in die Historie.
 
+**Wichtig — ausgeliefert wird aus drei Zweigen, nicht aus `main`:** jsDelivr liefert nur
+Pakete bis 50 MB, alle Sprachen zusammen sind 112 MB (am 20.12.2026 gemessen: mit einem
+gemeinsamen Stand kamen nicht zwischengespeicherte Blätter als 403 zurück). Deshalb
+enthalten `blaetter-de`, `blaetter-en` und `blaetter-el` je nur ihre Sprache (37–39 MB);
+`softano_datenblatt.js` nennt je Sprache den Commit seines Zweigs. `main` ist die
+Gesamtablage. Nach einem Neubau alle drei Zweige neu schreiben und die Commits in
+`softano_datenblatt.js` umstellen.
+
 ## Inhalt eines Blattes
 
 Zwei A4-Seiten: Kopf mit Modell, Hersteller und Zustand · sechs Kennzahlen ·
