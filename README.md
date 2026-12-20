@@ -3,7 +3,7 @@
 Technische Datenblätter zu den Hardwareprodukten von [softano.eu](https://softano.eu),
 je Modell in Deutsch, Englisch und Griechisch.
 
-**83 Modelle × 3 Sprachen = 249 Blätter.** Dateiname: `Softano_<Modell>_<Sprache>.pdf`,
+**223 Modelle × 3 Sprachen = 669 Blätter** (Stand 20.12.2026, vorher 83 Modelle). Dateiname: `Softano_<Modell>_<Sprache>.pdf`,
 Leerzeichen im Modellnamen als Unterstrich — zum Beispiel `Softano_PowerVault_MD1200_de.pdf`.
 
 ## Wofür dieses Repo da ist
@@ -15,18 +15,21 @@ https://cdn.jsdelivr.net/gh/Softano/softano-datenblaetter@<commit>/Softano_<Mode
 ```
 
 Sie liegen bewusst **nicht** im Repo `Softano/softano-shop`. Dort stehen 1,5 MB Code; die
-Blätter wiegen 78 MB, und bei jedem Neubau kämen weitere 78 MB dauerhaft in die Historie.
+Blätter wiegen 112 MB, und bei jedem Neubau kämen sie dauerhaft in die Historie.
 
 ## Inhalt eines Blattes
 
-Zwei A4-Seiten: Kopf mit Modell, Hersteller und Zustandsklasse · Kennzahlen · vollständige
-technische Daten · maßstäbliche Schemazeichnung der Laufwerksschächte je Gehäusevariante ·
-Zustandsklassen · Garantie- und Versandbedingungen · Herstellerhinweise nach GPSR.
-Gekacheltes Wasserzeichen „softano.eu" auf jeder Seite.
+Zwei A4-Seiten: Kopf mit Modell, Hersteller und Zustand · sechs Kennzahlen ·
+Schemazeichnung der Laufwerksschächte · vollständige technische Daten · Zustand und
+Herkunft mit Klasse A · Garantie und Lieferzeit · Herstelleradresse EU (GPSR) · Quelle ·
+Fußzeile mit Logo und Kontakt je Sprache. Kleines schräges Wasserzeichen „softano.eu"
+wie auf den Softwarekarten.
 
-Alle technischen Angaben stammen aus Herstellerunterlagen. Was dort nicht steht, bleibt leer.
+Alle Inhalte kommen aus dem Live-Produkttext im Shop, damit Blatt und Produktseite nie
+auseinanderlaufen. Was dort nicht steht, steht auch hier nicht.
 
 ## Erzeugt von
 
-`cards/hardware/datenblatt.py` über `cards/hardware/drucken.py`.
-Verlinkt durch `softano_datenblatt.js` im Repo `Softano/softano-shop`.
+`werkzeug/datenblatt/` im Repo `Softano/softano-shop`: `alle.py` (HTML aus dem Shop),
+`render.js` (PDF mit Chromium, Schrift aus `schrift/`), `pruefen.py` (Abgleich jedes
+Blattes mit dem Produkttext). Verlinkt durch `softano_datenblatt.js` im selben Repo.
