@@ -3,7 +3,7 @@
 Technische Datenblätter zu den Hardwareprodukten von [softano.eu](https://softano.eu),
 je Modell in Deutsch, Englisch und Griechisch.
 
-**223 Modelle × 3 Sprachen = 669 Blätter** (Stand 20.12.2026, vorher 83 Modelle). Dateiname: `Softano_<Modell>_<Sprache>.pdf`,
+**223 Modelle × 3 Sprachen = 669 Blätter** (Stand 24.12.2026). Dateiname: `Softano_<Modell>_<Sprache>.pdf`,
 Leerzeichen im Modellnamen als Unterstrich — zum Beispiel `Softano_PowerVault_MD1200_de.pdf`.
 
 ## Wofür dieses Repo da ist
@@ -27,7 +27,7 @@ Gesamtablage. Nach einem Neubau alle drei Zweige neu schreiben und die Commits i
 
 ## Inhalt eines Blattes
 
-Zwei A4-Seiten: Kopf mit Modell, Hersteller und Zustand · sechs Kennzahlen ·
+Höchstens zwei A4-Seiten im Softano-CI (dunkles Kopfband, Roboto): Kopf mit Modell, Hersteller und Zustand · sechs Kennzahlen ·
 Schemazeichnung der Laufwerksschächte · vollständige technische Daten · Zustand und
 Herkunft mit Klasse A · Garantie und Lieferzeit · Herstelleradresse EU (GPSR) · Quelle ·
 Fußzeile mit Logo und Kontakt je Sprache. Kleines schräges Wasserzeichen „softano.eu"
